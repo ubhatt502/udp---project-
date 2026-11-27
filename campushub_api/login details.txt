@@ -1,0 +1,18 @@
+
+
+email:- student1001@example.com
+pass:- Campus@12345
+
+professor :-
+
+Login ID	professor@ex.com
+Password	professor@12345
+Selected role	Professor
+University	LJ University
+
+admin :-
+User ID: ADMIN001
+Email: admin@ex.com
+Role: admin
+University: LJ University
+password: Admin@123123
